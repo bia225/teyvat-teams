@@ -1,82 +1,82 @@
 {
   "charactersUpdated": "2026-11-12",
-  "charactersChecked": "2026-11-27",
-  "teamsChecked": "2026-11-27",
+  "charactersChecked": "2026-11-29",
+  "teamsChecked": "2026-11-29",
   "guides": {
     "neuvillette": {
       "version": "Luna IV",
       "hash": "703b9f097024b98a",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     },
     "mavuika": {
       "version": "5.7",
       "hash": "93edaa3aaff1febc",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     },
     "arlecchino": {
       "version": "Luna VIII",
       "hash": "b785cdd8a807f924",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     },
     "flins": {
       "version": "Luna V",
       "hash": "b46ca9b869e41e8c",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     },
     "skirk": {
       "version": "7.1",
       "hash": "7e0fe20504aacc4d",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     },
     "raiden": {
       "version": "5.7",
       "hash": "84d1e12ffb748e41",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     },
     "keqing": {
       "version": null,
       "hash": "beb690d007a3a855",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     },
     "columbina": {
       "version": "7.0",
       "hash": "54e09c9db62c5f0e",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     },
     "varesa": {
       "version": "7.1",
       "hash": "5e475eca6935d716",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     },
     "zibai": {
       "version": "Luna VI",
       "hash": "1b95c1a52f0c40ec",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     },
     "varka": {
       "version": "7.1",
       "hash": "c9737fc1df104e7b",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     },
     "wriothesley": {
       "version": "7.0",
       "hash": "5da30c184938ebb2",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     },
     "nefer": {
       "version": "Luna II",
       "hash": "ffd879822a187705",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     },
     "sandrone": {
       "version": "7.1",
       "hash": "daf2b4a7f3af189d",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     },
     "lohen": {
       "version": "7.1",
       "hash": "9233ea65563d90af",
-      "checked": "2026-11-27"
+      "checked": "2026-11-29"
     }
   },
   "guideProbes": {
@@ -121,12 +121,12 @@
     "ineffa": "2026-11-15",
     "kuki": "2026-11-15",
     "lisa": "2026-11-15",
-    "mitya": "2026-11-15",
+    "mitya": "2026-11-29",
     "ororon": "2026-11-15",
     "razor": "2026-11-15",
     "sara": "2026-11-15",
     "sethos": "2026-11-15",
-    "valeriy": "2026-11-15",
+    "valeriy": "2026-11-29",
     "yae": "2026-11-15",
     "aloy": "2026-11-16",
     "ayaka": "2026-11-16",
