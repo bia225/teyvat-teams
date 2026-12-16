@@ -129,5 +129,7 @@
   {"id":"traveler-pyro","name":"Traveler (Pyro)","element":"pyro","weapon":"sword","rarity":5},
   {"id":"traveler-cryo","name":"Traveler (Cryo)","element":"cryo","weapon":"sword","rarity":5},
   {"id":"manekin","name":"Manekin","element":"varies","weapon":"sword","rarity":5},
-  {"id":"manekina","name":"Manekina","element":"varies","weapon":"sword","rarity":5}
+  {"id":"manekina","name":"Manekina","element":"varies","weapon":"sword","rarity":5},
+  {"id":"anastasya","name":"Anastasya","element":"cryo","weapon":"bow","rarity":5},
+  {"id":"danica","name":"Danica","element":"electro","weapon":"claymore","rarity":5}
 ]
